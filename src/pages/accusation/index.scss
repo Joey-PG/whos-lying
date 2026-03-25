@@ -1,0 +1,60 @@
+.accusation-page {
+  padding: 32px 24px;
+  min-height: 100vh;
+  background: #1a1a2e;
+
+  .section-title {
+    color: #e94560;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+
+  .section-desc {
+    color: #8892b0;
+    font-size: 13px;
+    margin-bottom: 24px;
+  }
+
+  .option-list {
+    margin-bottom: 36px;
+
+    .option-item {
+      background: #16213e;
+      border: 2px solid #2a3a5c;
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
+
+      &.selected {
+        border-color: #e94560;
+        background: rgba(233, 69, 96, 0.1);
+      }
+
+      &:active { opacity: 0.8; }
+
+      .option-text {
+        color: #ccd6f6;
+        font-size: 15px;
+      }
+    }
+  }
+
+  .submit-btn {
+    background: #e94560;
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+
+    &:active { opacity: 0.8; }
+
+    &.disabled {
+      background: #2a3a5c;
+      color: #8892b0;
+    }
+  }
+}

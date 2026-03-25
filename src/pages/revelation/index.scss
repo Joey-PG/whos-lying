@@ -1,0 +1,151 @@
+.revelation-page {
+  padding: 32px 24px;
+  min-height: 100vh;
+  background: #1a1a2e;
+
+  .score-card {
+    background: linear-gradient(135deg, #0f3460, #16213e);
+    border-radius: 20px;
+    padding: 36px;
+    text-align: center;
+    margin-bottom: 32px;
+    border: 1px solid #2a3a5c;
+
+    .score-label {
+      color: #8892b0;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .score-value {
+      color: #e94560;
+      font-size: 56px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .score-details {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+
+      .detail-item {
+        .detail-label {
+          color: #8892b0;
+          font-size: 12px;
+        }
+
+        .detail-val {
+          color: #ccd6f6;
+          font-size: 16px;
+          font-weight: bold;
+        }
+
+        .detail-val.correct { color: #2ecc71; }
+        .detail-val.wrong { color: #e94560; }
+      }
+    }
+  }
+
+  .truth-section {
+    background: #16213e;
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 24px;
+    border-left: 4px solid #2ecc71;
+
+    .truth-title {
+      color: #2ecc71;
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 16px;
+    }
+
+    .truth-text {
+      color: #ccd6f6;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+  }
+
+  .timeline-section {
+    background: #16213e;
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 24px;
+
+    .timeline-title {
+      color: #f39c12;
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .timeline-item {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 16px;
+
+      .tl-time {
+        color: #e94560;
+        font-size: 14px;
+        font-weight: bold;
+        flex-shrink: 0;
+        width: 60px;
+      }
+
+      .tl-event {
+        color: #ccd6f6;
+        font-size: 14px;
+        line-height: 1.6;
+      }
+    }
+  }
+
+  .liar-reveal {
+    background: rgba(233, 69, 96, 0.1);
+    border: 1px solid #e94560;
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 32px;
+
+    .liar-title {
+      color: #e94560;
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+
+    .liar-text {
+      color: #ccd6f6;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+  }
+
+  .restart-btn {
+    background: #e94560;
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 24px;
+
+    &:active { opacity: 0.8; }
+  }
+
+  .home-btn {
+    background: transparent;
+    color: #8892b0;
+    text-align: center;
+    padding: 16px;
+    border: 1px solid #2a3a5c;
+    border-radius: 12px;
+    font-size: 15px;
+
+    &:active { opacity: 0.8; }
+  }
+}

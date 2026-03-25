@@ -10,14 +10,17 @@ const config = {
   },
   sourceRoot: 'src',
   outputRoot: 'dist',
-  plugins: [],
+  plugins: ['@tarojs/plugin-platform-weapp', '@tarojs/plugin-platform-h5'],
+  compiler: {
+    type: 'webpack5',
+    prebundle: { enable: false }
+  },
   defineConstants: {},
   copy: {
     patterns: [],
     options: {}
   },
   framework: 'react',
-  compiler: 'webpack5',
   mini: {
     postcss: {
       pxtransform: {
